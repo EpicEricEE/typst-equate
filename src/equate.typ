@@ -1,4 +1,4 @@
-#import "@preview/unichar:0.4.0"
+#import "@preview/unichar:0.4.1"
 
 // Element function for alignment points.
 #let align-point = $&$.body.func()
