@@ -1,6 +1,6 @@
 [package]
 name = "equate"
-version = "0.3.3"
+version = "0.3.4"
 entrypoint = "src/lib.typ"
 compiler = "0.15.0"
 authors = ["Eric Biedert"]
